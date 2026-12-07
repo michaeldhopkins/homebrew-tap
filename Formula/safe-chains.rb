@@ -1,8 +1,8 @@
 class SafeChains < Formula
   desc "Auto-allow safe, read-only bash commands in agentic coding tools"
   homepage "https://github.com/michaeldhopkins/safe-chains"
-  url "https://github.com/michaeldhopkins/safe-chains/archive/refs/tags/v0.244.0.tar.gz"
-  sha256 "12506d15eeb9ec14f158743c0057917fe9abab43a4c049cafb4d5e3721dc0f48"
+  url "https://github.com/michaeldhopkins/safe-chains/archive/refs/tags/v0.244.1.tar.gz"
+  sha256 "8b9fc9c81dde38d1a060ee82c5e0b657740a787ace2ed7aabcc82fdcd6322d44"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/michaeldhopkins/safe-chains.git", branch: "main"
 
