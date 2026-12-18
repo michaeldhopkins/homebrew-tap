@@ -1,8 +1,8 @@
 class Jjpr < Formula
   desc "Multi-forge stacked pull requests for Jujutsu"
   homepage "https://github.com/michaeldhopkins/jjpr"
-  url "https://github.com/michaeldhopkins/jjpr/archive/refs/tags/v0.45.3.tar.gz"
-  sha256 "4d5026d726f1a4382e9fcd222cb50385d6d29dfb0e656903ee5d055d35f1e88f"
+  url "https://github.com/michaeldhopkins/jjpr/archive/refs/tags/v0.46.0.tar.gz"
+  sha256 "e8170e5e048e8e5e485c3ab51a687d8b03d1fbe5f1a98b3e3593da2e65b234cf"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/michaeldhopkins/jjpr.git", branch: "main"
 
