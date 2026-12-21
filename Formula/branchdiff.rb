@@ -1,8 +1,8 @@
 class Branchdiff < Formula
   desc "Terminal UI showing unified diff of current branch vs its base"
   homepage "https://github.com/michaeldhopkins/branchdiff"
-  url "https://github.com/michaeldhopkins/branchdiff/archive/refs/tags/v0.79.0.tar.gz"
-  sha256 "62f233ba28e0de7a262d61479b325bcad4ff5772cd866d681e0d2a53c53b12b0"
+  url "https://github.com/michaeldhopkins/branchdiff/archive/refs/tags/v0.80.0.tar.gz"
+  sha256 "1f49b10d9e8188be7d7875cb7008e06f073f33325f644d0b1eb77fd8105faf3e"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/michaeldhopkins/branchdiff.git", branch: "main"
 
