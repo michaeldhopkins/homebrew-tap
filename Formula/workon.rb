@@ -1,8 +1,8 @@
 class Workon < Formula
   desc "Development workspace launcher with Zellij, Claude CLI, and branchdiff"
   homepage "https://github.com/michaeldhopkins/workon"
-  url "https://github.com/michaeldhopkins/workon/archive/refs/tags/v0.31.0.tar.gz"
-  sha256 "01bd275df23728a048d51316e7e963bd587ab03341bd20aeb7d8421b08895d6e"
+  url "https://github.com/michaeldhopkins/workon/archive/refs/tags/v0.31.1.tar.gz"
+  sha256 "0e5abd08a1db31b49fa9bab252b4ee09f3371397d3f58f57de396dff004e7572"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/michaeldhopkins/workon.git", branch: "main"
 
