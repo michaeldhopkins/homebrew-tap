@@ -1,8 +1,8 @@
 class Specdiff < Formula
   desc "Show test outline changes on a branch"
   homepage "https://github.com/michaeldhopkins/specdiff"
-  url "https://github.com/michaeldhopkins/specdiff/archive/refs/tags/v0.22.0.tar.gz"
-  sha256 "2005b45a477e664cb6f978bd9368ac8f2f5038807c72ef85dfb33eceae439b05"
+  url "https://github.com/michaeldhopkins/specdiff/archive/refs/tags/v0.23.1.tar.gz"
+  sha256 "a9f9f562afdbf897f6d7902a2bbfd8e9e80ca6f6388d4dcbddcb1607a59458ef"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/michaeldhopkins/specdiff.git", branch: "main"
 
